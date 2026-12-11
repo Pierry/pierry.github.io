@@ -2,7 +2,7 @@
   "episodes": [
     {
       "title": "Ep #24 - Agentes, Testes e Mensageria sem Hype",
-      "description": "3 temas que estão ficando centrais para times de tecnologia: como preparar produtos para agentes de IA com APIs confiáveis, como testar skills sem depender de APIs reais e como fazer escolhas mais inteligentes entre Kafka, RabbitMQ e SQS. A conversa passa por arquitetura, cultura de engenharia e tra",
+      "description": "<p>3 temas que estão ficando centrais para times de tecnologia: como preparar produtos para agentes de IA com APIs confiáveis, como testar skills sem depender de APIs reais e como fazer escolhas mais inteligentes entre Kafka, RabbitMQ e SQS. A conversa passa por arquitetura, cultura de engenharia e trade-offs práticos que impactam produto, operação e velocidade de entrega. Se você lidera times ou toma decisões técnicas, este episódio ajuda a separar hype de fundamento e a enxergar onde previsibilidade realmente vira vantagem competitiva.</p><p><br></p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/123120513/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-21%2Fa9912082-57ce-0310-4896-d8d872bf82f5.m4a",
       "pubDate": "2026-07-21",
       "duration": "00:30:18",
@@ -10,7 +10,7 @@
     },
     {
       "title": "Ep #23 - Trade-offs de IA e Arquitetura: Consistência, Skills e o Custo dos Agentes",
-      "description": "O <strong>episódio</strong> de hoje traz um resumo direto sobre as decisões que definem a escalabilidade e o custo de sistemas modernos. Exploramos os insights de Raul Junco sobre como a consistência não deve ser uma regra global, mas uma decisão ajustável por fluxo de produto. No mundo da IA, anali",
+      "description": "<p>O <strong>episódio</strong> de hoje traz um resumo direto sobre as decisões que definem a escalabilidade e o custo de sistemas modernos. Exploramos os insights de Raul Junco sobre como a consistência não deve ser uma regra global, mas uma decisão ajustável por fluxo de produto. No mundo da IA, analisamos a visão da Microsoft sobre a criação de skills enxutas para agentes, tratando o contexto como um recurso compartilhado e finito. Além disso, desvendamos com o Dr. Mike Pound por que loops de agentes multiplicam gastos com tokens e como o design de workflows influencia diretamente o seu &quot;burn rate&quot; de IA</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/122450688/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-6%2F40a2c315-25b7-6e97-eb66-2b5cfec71cf8.m4a",
       "pubDate": "2026-07-06",
       "duration": "00:27:45",
@@ -18,7 +18,7 @@
     },
     {
       "title": "Ep #22 - System Design #1 - Encurtador de URLs em Escala",
-      "description": "Neste episódio, mergulhamos no clássico desafio de <strong>System Design: o Encurtador de URLs</strong>. Embora a superfície funcional pareça simples — transformar uma URL longa em uma curta e redirecionar o usuário — a implementação em escala real revela temas complexos de arquitetura distribuída. ",
+      "description": "<p>Neste episódio, mergulhamos no clássico desafio de <strong>System Design: o Encurtador de URLs</strong>. Embora a superfície funcional pareça simples — transformar uma URL longa em uma curta e redirecionar o usuário — a implementação em escala real revela temas complexos de arquitetura distribuída. O que você vai aprender neste episódio:</p><ul><li><strong>Requisitos de Staff:</strong> Como definir requisitos funcionais e não funcionais, priorizando a <strong>alta disponibilidade e baixa latência</strong> no caminho crítico de redirecionamento.</li><li><strong>Estimativa de Carga:</strong> O impacto de gerenciar <strong>100 milhões de novos links e 3 bilhões de cliques por mês</strong>, lidando com 6 TB de dados anuais.</li><li><strong>Geração de Short Codes:</strong> As vantagens e riscos entre usar hashes, IDs sequenciais ou a estratégia recomendada de <strong>Unique IDs com permutação bijetiva e codificação Base62</strong>.</li><li><strong>Arquitetura de Performance:</strong> O uso de <strong>cache em camadas (L1 local e L2 Redis)</strong> e por que o fluxo de <strong>Analytics deve ser totalmente desacoplado</strong> do fluxo de leitura para não comprometer o sistema.</li><li><strong>Segurança e Operação:</strong> Estratégias contra abusos (phishing e malware), monitoramento de métricas P99 e um <strong>roadmap de evolução</strong> do MVP à escala global.</li></ul><p>Ideal para engenheiros que buscam ir além do resumo de blog posts e entender os <strong>reais trade-offs</strong> de uma infraestrutura que suporta bilhões de eventos</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/121915529/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-24%2Fd0f302d8-726d-c19a-ae6d-d96dee569506.m4a",
       "pubDate": "2026-06-24",
       "duration": "00:22:42",
@@ -26,7 +26,7 @@
     },
     {
       "title": "Ep #21 - Engineering Manager 2.0: Do Gerente de Status ao Operador de Sistema",
-      "description": "Neste episódio, exploramos a evolução da liderança de engenharia para o cenário de 2026, onde o modelo clássico de gestão baseado em cobrança de prazos e rituais burocráticos deu lugar à figura do <strong>Engineering Manager 2.0</strong>.Diferente do gestor tradicional, o EM 2.0 atua como um <strong",
+      "description": "<p>Neste episódio, exploramos a evolução da liderança de engenharia para o cenário de 2026, onde o modelo clássico de gestão baseado em cobrança de prazos e rituais burocráticos deu lugar à figura do <strong>Engineering Manager 2.0</strong>.Diferente do gestor tradicional, o EM 2.0 atua como um <strong>operador de sistema</strong>, focando em alavancas de <strong>produtividade agêntica</strong> e na criação de um ambiente onde humanos e IAs colaboram com clareza e segurança. Ao longo da conversa, detalhamos como navegar o papel de &quot;IC Manager&quot;, equilibrando a mão na massa técnica com a estratégia de pessoas.</p><p><strong>Os principais tópicos abordados incluem:</strong></p><ul><ul><li><strong>Gestão de Alavancas:</strong> Por que o código se tornou a menor parte do trabalho e como garantir que a energia do time esteja no problema certo.</li></ul><ul><li><strong>Produtividade Agêntica:</strong> Como criar contratos explícitos para o uso de IA, evitando a &quot;entropia agêntica&quot; e estabelecendo níveis de autonomia.</li></ul><ul><li><strong>Colaboração de Alta Fidelidade:</strong> A transformação do Daily em um checkpoint de coordenação e o uso de interfaces claras para escalar o time.</li></ul><ul><li><strong>Pull Request como Ferramenta de Liderança:</strong> Como utilizar o PR para validar arquitetura, ensinar padrões e disseminar contexto sistêmico.</li></ul><ul><li><strong>Harness Engineering e Estratégia:</strong> O papel do manager na criação de trilhos e limites que convertem a potência tecnológica em movimento útil para o negócio.</li></ul><ul><li><strong>O Novo Formato de 1:1:</strong> O foco deixa de ser o esforço visível e passa a ser o desenvolvimento de <strong>julgamento</strong> e autonomia.</li></ul></ul><p>Ao final, apresentamos um <strong>playbook prático com 10 passos</strong> para novos managers e líderes técnicos que desejam atuar como designers de contexto e multiplicadores de capacidade em suas organizações</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/120519968/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-25%2Fed47dde8-a56d-c969-b5ac-ec252264ecda.m4a",
       "pubDate": "2026-05-25",
       "duration": "00:29:33",
@@ -34,7 +34,7 @@
     },
     {
       "title": "Ep #20 - Harness Engineering na prática, como Guides, Sensors, Skills, References, Evals, Agentes e Pipeline viram um sistema vivo",
-      "description": "Um episódio sobre o que quase ninguém explica direito: O sistema inteiro por trás de agentes úteis. A abordagem demonstra que o sucesso de um agente não depende apenas do prompt, mas de uma estrutura conectada envolvendo guide, sensor, skill, reference, eval, Wilson score, task(), síntese cruzada, h",
+      "description": "<p>Um episódio sobre o que quase ninguém explica direito: </p><p>O sistema inteiro por trás de agentes úteis. A abordagem demonstra que o sucesso de um agente não depende apenas do prompt, mas de uma estrutura conectada envolvendo guide, sensor, skill, reference, eval, Wilson score, task(), síntese cruzada, hook, pre commit, pre push, pipeline e feedback loop, permitindo que o sistema se corrija e melhore continuamente.</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/119576965/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-6%2F2449d5b3-8e06-c968-2d90-6b52e852d52f.m4a",
       "pubDate": "2026-05-06",
       "duration": "00:16:30",
@@ -42,7 +42,7 @@
     },
     {
       "title": "Ep #19 - Equilibrando Complexidade e Eficiência na Era da IA e da Escala",
-      "description": "Este episódio explora como as escolhas de arquitetura e organização definem o sucesso de sistemas modernos, abordando três temas fundamentais para a engenharia de software atual:<ol><li><strong>Arquiteturas Multiagente:</strong> Uma análise sobre quando a sofisticação de múltiplos agentes de IA é re",
+      "description": "<p>Este episódio explora como as escolhas de arquitetura e organização definem o sucesso de sistemas modernos, abordando três temas fundamentais para a engenharia de software atual:</p><ol><li><strong>Arquiteturas Multiagente:</strong> Uma análise sobre quando a sofisticação de múltiplos agentes de IA é realmente necessária e quando ela se torna apenas um custo adicional de coordenação e latência. Discutem-se as principais topologias, como <strong>Orchestrator-worker</strong> e <strong>Pipeline</strong>, enfatizando que sistemas de agentes devem ser tratados com o rigor do design de sistemas tradicional.</li><li><strong>Serving de Modelos na Netflix:</strong> O caso de como a Netflix utiliza uma API única de serving e um <strong>control plane centralizado</strong> para desacoplar a complexidade da infraestrutura de ML dos microsserviços clientes. Esse modelo de roteamento estratégico permite que pesquisadores iterem rapidamente em experimentos sem impactar a segurança operacional.</li><li><strong>Leis Clássicas da Engenharia de Software:</strong> Uma reflexão sobre como princípios antigos — como as leis de <strong>Gall, Conway, Brooks e Goodhart</strong> — continuam essenciais para navegar nos desafios impostos pelo fluxo de trabalho com IA. O episódio reforça que novas ferramentas não eliminam problemas fundamentais de coordenação e incentivos.</li></ol><p>O resumo central é que <strong>escalar bem não se trata de adicionar complexidade por padrão, mas de colocá-la no lugar certo</strong>, priorizando a simplicidade e o desacoplamento estratégico</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/119515633/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-5%2F946a8afd-d0a1-a9df-d4a5-146090ec7ea7.m4a",
       "pubDate": "2026-05-05",
       "duration": "00:25:07",
@@ -50,7 +50,7 @@
     },
     {
       "title": "Ep #18 - Corretude, Resiliência e a Evolução da IA Agêntica",
-      "description": "Este episódio foca em três temas fundamentais para a construção de produtos e plataformas em escala: a <strong>corretude em sistemas orientados a eventos</strong>, estratégias de <strong>proteção de banco de dados</strong> em ambientes multitenant e os novos avanços do <strong>GPT-5.5</strong> para ",
+      "description": "<p>Este episódio foca em três temas fundamentais para a construção de produtos e plataformas em escala: a <strong>corretude em sistemas orientados a eventos</strong>, estratégias de <strong>proteção de banco de dados</strong> em ambientes multitenant e os novos avanços do <strong>GPT-5.5</strong> para automação de tarefas.O conteúdo explora como sistemas de eventos podem falhar silenciosamente e destaca a <strong>idempotência</strong> e o padrão <strong>transactional outbox</strong> como requisitos essenciais de arquitetura. Além disso, detalha o caso da Uber, que substituiu limites de taxa estáticos por <strong>gerenciamento de carga baseado em concorrência</strong> e filas adaptativas para garantir a estabilidade do sistema. Por fim, discute o impacto do GPT-5.5 no <strong>coding agêntico</strong> e no uso real de computador, incentivando lideranças a olharem para a IA como uma ferramenta de execução operacional e não apenas como um chatbot. O objetivo central é fornecer decisões práticas para que engenheiros criem sistemas que permaneçam eficientes sob alta complexidade<br /></p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/119225774/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-29%2F04cf6250-c5d1-d77c-cfbe-6d95cba80c16.m4a",
       "pubDate": "2026-04-29",
       "duration": "00:29:30",
@@ -58,7 +58,7 @@
     },
     {
       "title": "Ep #17 - Claude Code vs Codex vs Cursor: A Guerra das IAs de Código",
-      "description": "Neste episódio mergulhamos sem filtros na disputa entre as três ferramentas que estão redefinindo a construção de software: <strong>Claude Code, Codex e Cursor</strong>. Analisamos a transição da era do autocomplete para a era dos <strong>agentes autônomos</strong>, que já respondem por 35% dos pull",
+      "description": "<p>Neste episódio mergulhamos sem filtros na disputa entre as três ferramentas que estão redefinindo a construção de software: <strong>Claude Code, Codex e Cursor</strong>. Analisamos a transição da era do autocomplete para a era dos <strong>agentes autônomos</strong>, que já respondem por 35% dos pull requests internos de empresas de ponta. O episódio detalha os diferenciais técnicos reais de cada plataforma:</p><ul><li><strong>Cursor:</strong> A IDE que unifica o fluxo de trabalho com <strong>agentes na nuvem</strong> e modelos próprios como o Composer 2.</li><li><strong>Claude Code:</strong> A ferramenta para quem busca controle absoluto via terminal, oferecendo uma janela de contexto sem precedentes de <strong>1 milhão de tokens</strong>.</li><li><strong>Codex:</strong> A aposta da OpenAI em <strong>delegação assíncrona</strong> e tarefas de longa duração em sandboxes isoladas.</li></ul><p>Além da comparação técnica, discutimos casos reais de sucesso em empresas como <strong>Box, Amplitude e o banco NAB</strong>, e abordamos a necessidade crítica de métricas de ROI para evitar o fenômeno do <strong>&quot;tokenmaxxing&quot;</strong>. Um episódio essencial para devs, CTOs e líderes de engenharia que precisam decidir qual ferramenta adotar em um cenário de ruptura tecnológica</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/119003345/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-24%2Ff430b34b-a5c2-33f8-7322-264539bc8aac.m4a",
       "pubDate": "2026-04-24",
       "duration": "00:22:42",
@@ -66,7 +66,7 @@
     },
     {
       "title": "Ep #16 - Harness Engineering na Era dos Agentes de Código",
-      "description": "Neste episódio, mergulhamos no conceito de Harness Engineering, uma das práticas mais discutidas na engenharia de software em 2026. O programa explica a definição fundamental de que um agente de IA é o resultado da soma de um modelo com seu harness (o sistema de controles, direcionamento e envolvent",
+      "description": "<p>Neste episódio, mergulhamos no conceito de Harness Engineering, uma das práticas mais discutidas na engenharia de software em 2026. O programa explica a definição fundamental de que um agente de IA é o resultado da soma de um modelo com seu harness (o sistema de controles, direcionamento e envolventes).</p><p>A conversa detalha os dois pilares dessa estrutura: os Guides (controles de feedforward que orientam o agente antes da execução) e os Sensors (controles de feedback que corrigem a produção automaticamente). Além disso, exploramos a matriz de controles Computacionais vs. Inferenciais e como aplicar esse framework em todas as etapas do projeto, desde o PRD e o Planejamento até o Desenvolvimento.</p><p>O objetivo central discutido é como o harness permite que os agentes operem com mais autonomia, filtrando problemas mecânicos para que a atenção humana seja direcionada para decisões técnicas de alto valor e impacto arquitetural. Por fim, apresentamos o conceito de Steering Loop, o ciclo de melhoria contínua que transforma falhas em novos sensores ou guias para o sistema</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/118835909/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-22%2F422577724-44100-2-2e1d4b1205c8c.m4a",
       "pubDate": "2026-04-22",
       "duration": "00:21:48",
@@ -74,7 +74,7 @@
     },
     {
       "title": "Ep #15 - Test Harness: do PRD ao Deploy",
-      "description": "Episódio especial mergulhando fundo em Test Harness do começo ao fim: mostramos como estruturar a infraestrutura de testes desde o PRD, passando pelo planejamento, desenvolvimento e deploy em produção. Cobrimos projetos novos e legado, com a abordagem <strong>strangler fig</strong>, exemplos prático",
+      "description": "<p>Episódio especial mergulhando fundo em Test Harness do começo ao fim: mostramos como estruturar a infraestrutura de testes desde o PRD, passando pelo planejamento, desenvolvimento e deploy em produção. Cobrimos projetos novos e legado, com a abordagem <strong>strangler fig</strong>, exemplos práticos e a verdade sobre testes frágeis: são problema de arquitetura, não de teste.</p><p><br></p><p>#TestHarness #SoftwareTesting #SoftwareEngineering #TechDigest #CleanCode #DevOps #QualidadeDeSoftware</p><p><strong>Mais conteúdo em </strong><a href=\"pierry.github.io\" target=\"_blank\" rel=\"noopener noreferer\"><strong>pierry.github.io</strong></a></p><p><br></p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/118605246/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-17%2Ff9d53e3e-62ec-9e52-4de9-918f2da97678.m4a",
       "pubDate": "2026-04-17",
       "duration": "00:28:57",
@@ -82,7 +82,7 @@
     },
     {
       "title": "Ep #14 - Harnesses de IA: O Novo Jeito de Programar",
-      "description": "Neste episódio do Pierry's Tech Digest, exploramos por que o <strong>harness de IA</strong> está se tornando o componente mais crítico na produtividade de software, possivelmente superando a importância do modelo em si. Enquanto os modelos (como GPT-4 ou Claude) funcionam como o \"motor\", o harness é",
+      "description": "<p>Neste episódio do Pierry's Tech Digest, exploramos por que o <strong>harness de IA</strong> está se tornando o componente mais crítico na produtividade de software, possivelmente superando a importância do modelo em si. Enquanto os modelos (como GPT-4 ou Claude) funcionam como o \"motor\", o harness é o \"carro\" completo: o ambiente e a infraestrutura que fornecem <strong>memória persistente, acesso a ferramentas e contexto profundo</strong> de código.</p><p>O episódio detalha cinco dos principais harnesses atuais: <strong>Claude Code</strong>, focado em profundidade via terminal; <strong>OpenAI Codex CLI</strong>, para integração com o ecossistema GPT; <strong>Cursor</strong>, o editor gráfico que indexa toda a codebase; <strong>Gemini CLI</strong>, com sua janela de contexto massiva de 1 milhão de tokens; e o <strong>OpenClaw</strong>, um harness pessoal para orquestração de vida e automação. Discutimos também a tendência de <strong>\"harnesses compostos\"</strong>, onde agentes especializados orquestram outros agentes para resolver problemas complexos.</p><p>Além disso, analisamos seis artigos essenciais da semana, cobrindo:</p><ul><ul><li>A <strong>economia dos times de software</strong> e como cada decisão técnica é uma alocação de capital.</li></ul><ul><li>Novos sistemas do Google Research onde <strong>agentes especializados superam humanos</strong> na criação de figuras científicas e revisão de papers.</li></ul><ul><li>O conceito de <strong>\"fronteira irregular\"</strong> na cibersegurança, provando que modelos menores podem ser tão eficazes quanto os gigantes em tarefas específicas.</li></ul><ul><li>A reinvenção da busca no LinkedIn usando <strong>LLMs destilados e GPUs</strong>.</li></ul><ul><li>O polêmico caso do modelo <strong>Claude Mythos</strong> da Anthropic, considerado avançado demais para o lançamento público devido a riscos de segurança.</li></ul><ul><li>A visão da Microsoft sobre <strong>engenharia de plataforma agêntica</strong> com o Git-ape.</li></ul></ul><p><strong>O harness é onde a diferenciação real acontece.</strong> Se você quer multiplicar sua produtividade, este episódio explica por que você deve investir na configuração do seu ambiente de IA hoje mesmo</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/118384240/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-13%2Fea42802a-09ca-a05e-301a-fb0dbaea8542.m4a",
       "pubDate": "2026-04-13",
       "duration": "00:27:59",
@@ -90,7 +90,7 @@
     },
     {
       "title": "Ep #13 - Gemma 4, a Engenharia por trás do S3 e Agentes de IA em Produção",
-      "description": "Neste episódio do Pierry's Tech Digest, analisamos as três notícias mais impactantes para desenvolvedores e líderes de engenharia dos últimos dias. Começamos com o bombástico lançamento do <strong>Gemma 4</strong> pelo Google, discutindo como essa nova geração de modelos abertos está mudando a dinâm",
+      "description": "<p>Neste episódio do Pierry's Tech Digest, analisamos as três notícias mais impactantes para desenvolvedores e líderes de engenharia dos últimos dias. Começamos com o bombástico lançamento do <strong>Gemma 4</strong> pelo Google, discutindo como essa nova geração de modelos abertos está mudando a dinâmica de \"build-vs-buy\" e permitindo que empresas rodem IA localmente com total controle e menor custo. Em seguida, fazemos um <strong>deep dive técnico no AWS S3</strong>. Entenda como o sistema alcança a marca de 100 trilhões de objetos e durabilidade de \"11 noves\" através do desacoplamento entre metadados e dados, além de processos ativos de integridade. Por fim, desmistificamos a construção de <strong>agentes de IA para produção</strong>. Se você quer sair dos protótipos, precisa parar de pensar em prompts e começar a projetar <strong>máquinas de estado</strong>. Cobrimos as quatro decisões críticas: seleção de ferramentas, retenção de memória, condições de término e observabilidade</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/118028485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-6%2Fa220645d-cd93-9a9c-a85f-309ab18053ca.m4a",
       "pubDate": "2026-04-06",
       "duration": "00:14:38",
@@ -98,7 +98,7 @@
     },
     {
       "title": "Ep #12 [EN] - The Month AI Agents Went Mainstream: March 2026 Digest",
-      "description": "Welcome to the 1a Monthly Digest, your executive summary of the most important developments in software engineering and AI from the past month. <strong>March 2026</strong> will be remembered as the turning point when AI agents stopped being experimental and started becoming infrastructure. In this e",
+      "description": "<p>Welcome to the 1a Monthly Digest, your executive summary of the most important developments in software engineering and AI from the past month. <strong>March 2026</strong> will be remembered as the turning point when AI agents stopped being experimental and started becoming infrastructure. </p><p>In this episode, we distill 12 of the month's most impactful stories into four critical themes:</p><ul><li><strong>AI Memory and Architecture Breakthroughs:</strong> We explore DeepSeek’s \"Engram,\" a breakthrough solving the context window problem through hierarchical memory, and DeepMind’s new system for autonomous scientific discovery.</li><li><strong>The Agent Revolution:</strong> A deep dive into Claude’s \"Computer Use\" feature and practical, battle-tested lessons from PostHog on building agent architectures that actually work in production.</li><li><strong>Practical AI Coding Lessons:</strong> Why you should stop using AI like a simple chatbot. We discuss advanced workflows for Claude Code and Cursor, balanced with a \"reality check\" on how AI can inadvertently create tech debt if not managed with a \"trust but verify\" mindset.</li><li><strong>Foundation Patterns:</strong> Why Retrieval-Augmented Generation (RAG) is the key to solving hallucinations and why evergreen engineering skills, like the \"Expand/Contract\" pattern for database refactoring, remain essential in an AI-driven world.</li></ul><p>Whether you are an AI engineer or a software architect, this episode provides the frameworks and hard-won lessons needed to move from \"doing the work\" to \"overseeing the work\" in this new era of autonomous systems</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/117816330/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-1%2Fb6527217-5f53-0628-332a-40bd920ea56e.m4a",
       "pubDate": "2026-04-01",
       "duration": "00:21:43",
@@ -106,7 +106,7 @@
     },
     {
       "title": "Ep #11 [PTBR] - System Design Mobile, RAG e DeepSeek Engram",
-      "description": "Neste episódio: <ul><li>Como mandar bem em entrevistas de System Design Mobile;</li><li>Por que RAG é essencial pra IA em produção</li><li>Como o DeepSeek resolveu o problema de memória dos LLMs. </li></ul>Três insights que todo dev precisa conhecer!<br>",
+      "description": "<p>Neste episódio: </p><ul><li>Como mandar bem em entrevistas de System Design Mobile;</li><li>Por que RAG é essencial pra IA em produção</li><li>Como o DeepSeek resolveu o problema de memória dos LLMs. </li></ul><p>Três insights que todo dev precisa conhecer!</p><p><br></p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/117741521/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-31%2F8b738d4e-8ee0-9702-811d-89cec82628a8.m4a",
       "pubDate": "2026-03-31",
       "duration": "00:24:43",
@@ -114,7 +114,7 @@
     },
     {
       "title": "Ep #10 [EN] - From Pattern Recognition to Scientific Discovery: The Global Race for Agentic AI",
-      "description": "In this milestone 10th episode of <strong>Pierry's Tech Digest</strong>, we explore a week of massive breakthroughs that are fundamentally shifting the AI landscape from simple assistants to sophisticated, creative collaborators.<strong>What we cover in this episode:</strong><ul><ul><li><strong>Deep",
+      "description": "<p>In this milestone 10th episode of <strong>Pierry's Tech Digest</strong>, we explore a week of massive breakthroughs that are fundamentally shifting the AI landscape from simple assistants to sophisticated, creative collaborators.<strong>What we cover in this episode:</strong></p><ul><ul><li><strong>DeepSeek Engram &amp; The Memory Revolution:</strong> We dive into DeepSeek's new paper, <em>Engram</em>, which tackles the frustrating \"context window\" limit of LLMs. Learn how their hierarchical memory system—inspired by human working, episodic, and semantic memory—allows AI to retain long-term knowledge efficiently without expensive recomputation. This could be the end of the \"forgetful AI\" problem for large codebases and long research tasks.</li></ul><ul><li><strong>DeepMind Changes Science Forever:</strong> AI is moving beyond simple pattern recognition. We discuss how DeepMind's new system demonstrates \"scientific creativity,\" proposing novel hypotheses in materials science that have led to the discovery of real compounds no human team had predicted.</li></ul><ul><li><strong>Claude Computer Use - Real Agent or Hype?:</strong> Anthropic has given Claude the ability to \"see\" and interact with your computer screen just like a human. We analyze the potential of these universal agents against the very real challenges of latency, accuracy, and the significant security risks of giving an AI literal control over your desktop.</li></ul></ul><p><strong>Conclusion:</strong> 2026 is shaping up to be the year where AI agents either become an essential part of our infrastructure or face their most difficult reality check. If you're an engineer or a tech leader, you can't afford to miss this deep dive into the future of agentic AI</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/117665818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-30%2F6654849c-6176-acb3-d4c9-40acff26fa16.m4a",
       "pubDate": "2026-03-30",
       "duration": "00:19:38",
@@ -122,7 +122,7 @@
     },
     {
       "title": "Ep #9 [EN] - AI Make Code Worse? PostHog's AI Agent Lessons",
-      "description": "In this episode, we explore three hot topics:<br>🎯 PostHog: 2 Years Building AI Agents- Why MCP + Skills + Context is the winning pattern- 34% of dashboards created via MCP, not built-in agent- Don&#39;t build custom agent before validating with simpler approaches<br>🎯 Did AI Make Code Worse? 5 Crit",
+      "description": "<p>In this episode, we explore three hot topics:</p><p><br></p><p>🎯 PostHog: 2 Years Building AI Agents</p><p>- Why MCP + Skills + Context is the winning pattern</p><p>- 34% of dashboards created via MCP, not built-in agent</p><p>- Don&#39;t build custom agent before validating with simpler approaches</p><p><br></p><p>🎯 Did AI Make Code Worse? 5 Critical Observations</p><p>- AI is wrong with absolute confidence</p><p>- The &quot;fix this&quot; loop is a deadly trap</p><p>- Treat AI output as a junior dev&#39;s first draft</p><p><br></p><p>🎯 Advanced Claude Code: 5 Features That 10x Productivity</p><p>- Hierarchical CLAUDE.md per directory</p><p>- Reusable Skills</p><p>- Parallel sub-agents</p><p><br></p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/117471432/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-25%2F9dd87583-e543-2252-eb72-c8904e21f236.m4a",
       "pubDate": "2026-03-25",
       "duration": "00:18:08",
@@ -130,7 +130,7 @@
     },
     {
       "title": "Ep #9 [PTBR] - IA Piorou o Código? O Que PostHog Aprendeu com AI Agents",
-      "description": "Neste episódio, exploramos três temas quentes:<br />🎯 PostHog: Lições de 2 Anos Construindo AI Agents- Por que MCP + Skills + Context é o padrão vencedor- 34% dos dashboards via MCP, não agente built-in- Não construa agente custom antes de validar com abordagens simples<br />🎯 IA Piorou o Código? 5 ",
+      "description": "<p>Neste episódio, exploramos três temas quentes:</p><p><br /></p><p>🎯 PostHog: Lições de 2 Anos Construindo AI Agents</p><p>- Por que MCP + Skills + Context é o padrão vencedor</p><p>- 34% dos dashboards via MCP, não agente built-in</p><p>- Não construa agente custom antes de validar com abordagens simples</p><p><br /></p><p>🎯 IA Piorou o Código? 5 Observações Críticas</p><p>- IA erra com confiança absoluta</p><p>- O loop \"conserta isso\" é uma armadilha mortal</p><p>- Trate output de IA como rascunho de dev júnior</p><p><br /></p><p>🎯 Claude Code Avançado: 5 Features que 10x Produtividade</p><p>- CLAUDE.md hierárquico por diretório</p><p>- Skills reutilizáveis</p><p>- Sub-agents paralelos</p><p><br /></p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/117471352/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-25%2F421ba98b-d65f-9112-184e-1a8d0fbdaa73.m4a",
       "pubDate": "2026-03-25",
       "duration": "00:23:55",
@@ -138,7 +138,7 @@
     },
     {
       "title": "Ep #8 [EN] - Claude Code, AI Career & Google Stitch",
-      "description": "In this episode, we explore how to use Claude Code beyond basics with Skills and Subagents, the complete roadmap to become an AI Engineer in 2026, and Google&#39;s new Stitch that generates production-ready UI code from prompts.",
+      "description": "<p>In this episode, we explore how to use Claude Code beyond basics with Skills and Subagents, the complete roadmap to become an AI Engineer in 2026, and Google&#39;s new Stitch that generates production-ready UI code from prompts.</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/117351634/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-23%2F568d04c8-5e39-7c32-d5ed-7f107771e029.m4a",
       "pubDate": "2026-03-23",
       "duration": "00:18:37",
@@ -146,7 +146,7 @@
     },
     {
       "title": "Ep #8 [PTBR] - Claude Code, Carreira IA e Google Stitch",
-      "description": "Neste episódio, exploramos como usar Claude Code além do básico com Skills e Subagents, o roadmap completo para se tornar engenheiro de IA em 2026, e o novo Google Stitch que gera código UI production-ready a partir de prompts.",
+      "description": "<p>Neste episódio, exploramos como usar Claude Code além do básico com Skills e Subagents, o roadmap completo para se tornar engenheiro de IA em 2026, e o novo Google Stitch que gera código UI production-ready a partir de prompts.</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/117349334/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-23%2F1c5fc88c-7c72-aa5c-ed53-995e73b54727.m4a",
       "pubDate": "2026-03-23",
       "duration": "00:22:10",
@@ -154,7 +154,7 @@
     },
     {
       "title": "Ep #7 [PTBR] - Reinforcement Learning: Os 21 Conceitos Essenciais",
-      "description": "Entenda como Reinforcement Learning transformou a IA moderna — dos robôs humanoides aos LLMs que você usa todo dia. Aprenda os 21 conceitos fundamentais explicados de forma simples: Agent, Environment, State, Action, Reward e como tudo isso se conecta ao RLHF por trás do ChatGPT",
+      "description": "<p>Entenda como Reinforcement Learning transformou a IA moderna — dos robôs humanoides aos LLMs que você usa todo dia. Aprenda os 21 conceitos fundamentais explicados de forma simples: Agent, Environment, State, Action, Reward e como tudo isso se conecta ao RLHF por trás do ChatGPT</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/117115081/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-18%2F55aec7d3-a956-367c-3473-d2c0b64431ee.m4a",
       "pubDate": "2026-03-18",
       "duration": "00:23:35",
@@ -162,7 +162,7 @@
     },
     {
       "title": "Ep #6 [PTBR] - Cursor: Arquitetura de IA para Código em Escala",
-      "description": "Como o Cursor processa milhões de completions de código por dia? Neste episódio, mergulhamos na entrevista exclusiva do ByteByteGo com o co-fundador do Cursor sobre janelas de contexto, latência e o futuro \"agêntico\" do desenvolvimento. Essencial para líderes técnicos avaliando ferramentas de IA.<br",
+      "description": "<p>Como o Cursor processa milhões de completions de código por dia? Neste episódio, mergulhamos na entrevista exclusiva do ByteByteGo com o co-fundador do Cursor sobre janelas de contexto, latência e o futuro \"agêntico\" do desenvolvimento. Essencial para líderes técnicos avaliando ferramentas de IA.</p><p><br /></p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/117062119/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-17%2F4ca82e11-7f1f-865f-c0d6-487d58a21914.m4a",
       "pubDate": "2026-03-17",
       "duration": "00:27:11",
@@ -170,7 +170,7 @@
     },
     {
       "title": "Ep #5 [EN] - Open Source AI Revolution & Real-Time Physics Breakthroughs",
-      "description": "In this episode, we explore the rapidly evolving landscape of open-source AI and a massive breakthrough in physics simulation. First, we dive into <strong>7 new open-source AI tools</strong> that are changing the game. From <strong>Agency Agents</strong> for multi-agent orchestration to <strong>Prom",
+      "description": "<p>In this episode, we explore the rapidly evolving landscape of open-source AI and a massive breakthrough in physics simulation. First, we dive into <strong>7 new open-source AI tools</strong> that are changing the game. From <strong>Agency Agents</strong> for multi-agent orchestration to <strong>PromptFoo</strong> for systematic prompt testing, we discuss why engineering teams are shifting from vendor lock-in to owning their own AI stack. Next, we look at <strong>Dynamic Duo</strong>, a new physics simulation technique that achieves near-real-time results for complex fluid and soft body interactions—a feat previously thought impossible. We break down the \"coarse plus fine\" multi-resolution pattern that is emerging as a critical meta-pattern across many computational domains. <strong>Key Takeaways from today's episode:</strong></p><ul><ul><li><strong>Own your AI infrastructure:</strong> Why the shift from vendor APIs to self-controlled AI systems is happening now.</li></ul><ul><li><strong>Multi-resolution as a meta-pattern:</strong> Using coarse representations for speed and fine representations for detail.</li></ul><ul><li><strong>Hybrid beats pure:</strong> How combining different methods intelligently outperforms any single approach in both AI and physics.</li></ul></ul>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/116869998/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-13%2F39e5f1e8-a546-57e0-7d00-bcee67276cb7.m4a",
       "pubDate": "2026-03-13",
       "duration": "00:22:41",
@@ -178,7 +178,7 @@
     },
     {
       "title": "Ep #4 [PTBR] - Cultura OpenAI, Busca Vetorial e o Futuro dos Prompts",
-      "description": "Neste episódio do Pierry's Tech Digest, mergulhamos nas estratégias que estão moldando o cenário tecnológico em 2026. Exploramos os bastidores da <strong>OpenAI</strong>, revelando como eles constroem equipes de elite através de contratações baseadas em <strong>pontos fortes</strong>, promoções cont",
+      "description": "<p>Neste episódio do Pierry's Tech Digest, mergulhamos nas estratégias que estão moldando o cenário tecnológico em 2026. Exploramos os bastidores da <strong>OpenAI</strong>, revelando como eles constroem equipes de elite através de contratações baseadas em <strong>pontos fortes</strong>, promoções contínuas e uma cultura onde novos engenheiros <strong>entregam código logo na primeira semana</strong>.No lado técnico, desvendamos o funcionamento da <strong>busca vetorial</strong> e por que o padrão <strong>RAG (Geração Aumentada de Recuperação)</strong> se tornou a infraestrutura essencial para aplicações de IA modernas, permitindo respostas precisas e fundamentadas em dados atualizados.Por fim, compartilhamos insights de um curso completo de <strong>engenharia de prompt</strong>, focando na arte de <strong>\"guiar\" em vez de \"comandar\"</strong> as IAs, utilizando exemplos e o raciocínio \"passo a passo\" para obter resultados superiores.<strong>Destaques do episódio:</strong></p><ul><ul><li><strong>Cultura de Engenharia:</strong> O que podemos aprender com o modelo de gestão da OpenAI.</li></ul><ul><li><strong>IA Generativa:</strong> Por que a busca semântica supera a busca por palavras-chave.</li></ul><ul><li><strong>Prompt Engineering:</strong> Técnicas avançadas para tornar suas interações com LLMs mais confiáveis e reproduzíveis.</li></ul></ul><p>Ideal para desenvolvedores, líderes de tecnologia e entusiastas de IA que desejam se manter à frente no mercado</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/116823026/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-12%2F26886be5-0f14-b393-1cd4-c37c25589aa1.m4a",
       "pubDate": "2026-03-12",
       "duration": "00:25:45",
@@ -186,7 +186,7 @@
     },
     {
       "title": "Ep #3 [EN] - System Design, 38 Essential Concepts",
-      "description": "Deep dive into Webhooks, WebRTC, CQRS, Event Sourcing, Circuit Breaker Pattern, Observability, Vector Databases, and 31 more system design concepts every senior engineer should know.",
+      "description": "<p>Deep dive into Webhooks, WebRTC, CQRS, Event Sourcing, Circuit Breaker Pattern, Observability, Vector Databases, and 31 more system design concepts every senior engineer should know.</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/116761495/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-11%2Fa46a4800-53ec-34fb-0ce1-89635bab383d.m4a",
       "pubDate": "2026-03-11",
       "duration": "00:21:57",
@@ -194,7 +194,7 @@
     },
     {
       "title": "Ep #2 [PTBR] - Estratégias de System Design e o Futuro da IA",
-      "description": "Aprenda o framework de 5 passos de um insider da AWS para dominar entrevistas de system design e articular trade-offs com clareza. Entenda a diferença crucial entre consistência e precisão em sistemas distribuídos e como escolher o modelo ideal para seu projeto. Descubra como o D4RT da DeepMind util",
+      "description": "<p>Aprenda o framework de 5 passos de um insider da AWS para dominar entrevistas de system design e articular trade-offs com clareza. Entenda a diferença crucial entre consistência e precisão em sistemas distribuídos e como escolher o modelo ideal para seu projeto. Descubra como o D4RT da DeepMind utiliza modelos de difusão para revolucionar a renderização gráfica através do aumento por IA</p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/116711594/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-10%2F419729220-44100-2-f04ba53263a07.m4a",
       "pubDate": "2026-03-10",
       "duration": "00:30:02",
@@ -202,7 +202,7 @@
     },
     {
       "title": "Ep #1 [EN] - Predicting the unseen in systems and AI",
-      "description": "Master <strong>System Design interviews</strong> using a structured new framework and learn to identify practical <strong>CAP Theorem patterns</strong> hidden in technical discussions. This episode also explores <strong>DeepMind's latest AI breakthrough</strong> in spatial reasoning and its transfor",
+      "description": "<p>Master <strong>System Design interviews</strong> using a structured new framework and learn to identify practical <strong>CAP Theorem patterns</strong> hidden in technical discussions. This episode also explores <strong>DeepMind's latest AI breakthrough</strong> in spatial reasoning and its transformative applications for robotics and autonomous vehicles. <strong>Stay ahead of the curve with our weekly Tech Digest briefing on the most critical architectural insights and technology trends for March 2026</strong></p>\n",
       "link": "https://anchor.fm/s/10ffb9108/podcast/play/116640777/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-9%2Fd2d7661e-7038-e24c-04fa-314e453d0e15.m4a",
       "pubDate": "2026-03-09",
       "duration": "00:11:00",
